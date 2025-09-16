@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Number guessing  game!</title>
+    <link rel="stylesheet" href="./style .css">
+
+</head>
+<body>
+    
+ <h1>🎲 Number Guessing Game 🎲</h1>
+ <label for="level">Choose Level:</label>
+  <select id="level" onchange="setLevel()">
+    <option value="10">Easy (1-10)</option>
+    <option value="50">Medium (1-50)</option>
+    <option value="100">Hard (1-100)</option>
+  </select>
+  <p id="rangeText">Guess a number between <b>1 and 10</b></p>
+  <input type="number" id="guessInput" placeholder="Enter guess">
+  <button onclick="checkGuess()">Guess</button>
+  <button onclick="resetGame()">Play Again</button>
+  <p id="message"></p>
+  <p id="attempts"></p>
+
+
+    <script src="./index.js"></script>
+</body>
+</html>
