@@ -33,3 +33,20 @@ let maxNumber = 10;
       document.getElementById("attempts").innerHTML = "";
       document.getElementById("guessInput").value = "";
     }
+    //////////////////////////
+    function checkGuess() {
+  let guess = parseInt(document.getElementById("guessInput").value);
+  let message = document.getElementById("message");
+
+  if (guess !== secretNumber) {
+    message.textContent = "❌ Wrong guess!";
+    message.classList.add("shake");
+
+    // 0.3s ke baad shake class hata do warna bar bar chalti nahi
+    setTimeout(() => {
+      message.classList.remove("shake");
+    }, 300);
+  } else {
+    message.textContent = "🎉 Correct! You win!";
+  }
+}
